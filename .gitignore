@@ -1,0 +1,6 @@
+train/
+test/
+.ipynb_checkpoints
+.env
+*.csv
+tempCodeRunnerFile.py
